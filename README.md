@@ -28,7 +28,7 @@ Praticar fundamentos importantes da linguagem Java, como:
 
 jogo-adivinhacao\
 └── src\
-└── JogoAdivinhacao.java
+└── advinhacao.java
 
 ## Como executar
 
@@ -36,15 +36,15 @@ jogo-adivinhacao\
 
 2.  Acesse a pasta do projeto:
 
-cd jogo-adivinhacao/src
+cd advinhacao/src
 
 3.  Compile o arquivo:
 
-javac JogoAdivinhacao.java
+javac advinhacao.java
 
 4.  Execute o programa:
 
-java JogoAdivinhacao
+java advinhacao
 
 ## Observação
 
